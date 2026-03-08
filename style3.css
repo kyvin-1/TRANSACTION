@@ -1,0 +1,166 @@
+/* ================================
+   style.css — Transaction System
+   ================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------- Container ---------- */
+.container {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #1a1a2e;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #4f8ef7;
+}
+
+h3 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #4f8ef7;
+    margin-bottom: 0.75rem;
+}
+
+/* ---------- Form Fields ---------- */
+.field {
+    margin-bottom: 1.25rem;
+}
+
+label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 0.35rem;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #333;
+    background: #fafafa;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    border-color: #4f8ef7;
+    box-shadow: 0 0 0 3px rgba(79, 142, 247, 0.1);
+    background: #fff;
+}
+
+/* ---------- Submit Button ---------- */
+button[type="submit"] {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #4f8ef7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #3a7be0;
+}
+
+/* ---------- Section (process.php) ---------- */
+.section {
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr td {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.9rem;
+    color: #444;
+    border-bottom: 1px dashed #eee;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr td:first-child {
+    width: 55%;
+    color: #666;
+}
+
+.discount { color: #e74c3c; font-weight: 600; }
+.tax      { color: #e67e22; font-weight: 600; }
+
+/* ---------- Total Box ---------- */
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f0f7ff;
+    border: 1px solid #4f8ef7;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.total-amount {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #4f8ef7;
+}
+
+/* ---------- Back Button ---------- */
+.btn-back {
+    display: block;
+    text-align: center;
+    padding: 0.65rem;
+    background: #f0f0f0;
+    color: #555;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-back:hover {
+    background: #4f8ef7;
+    color: #fff;
+}
